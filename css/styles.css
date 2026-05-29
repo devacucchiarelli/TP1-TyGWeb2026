@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    padding: 5px;
+}
+
+header{
+    background-color: #cfcfcf;
+    border: 2px solid black;
+
+    height: 150px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+}
+
+#logo{
+    position: absolute;
+    left: 20px;
+
+    font-size: 40px;
+    font-weight: bold;
+}
+
+#titulo{
+    text-align: center;
+}
+
+#contenedor-principal{
+    display: flex;
+
+    min-height: 500px;
+}
+
+nav{
+    width: 220px;
+
+    background-color: #b7ced4;
+
+    border-left: 2px solid black;
+    border-right: 2px solid black;
+    border-bottom: 2px solid black;
+
+    padding: 20px;
+}
+
+nav ul{
+    list-style: none;
+}
+
+nav li{
+    margin-bottom: 15px;
+}
+
+button{
+    width: 100%;
+    padding: 10px;
+
+    cursor: pointer;
+}
+
+main{
+    flex: 1;
+
+    background-color: #dbe8f3;
+
+    border-right: 2px solid black;
+    border-bottom: 2px solid black;
+
+    padding: 30px;
+}
+
+#frase{
+    margin-bottom: 30px;
+}
+
+#resultadoAPI h2{
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #999;
+}
+
+footer{
+    background-color: #dbe8f3;
+
+    border-left: 2px solid black;
+    border-right: 2px solid black;
+    border-bottom: 2px solid black;
+
+    text-align: right;
+
+    padding: 15px;
+
+    font-size: 32px;
+}
